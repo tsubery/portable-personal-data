@@ -1,8 +1,10 @@
 # Portable Personal Data
 
-**Version:** 0.1-draft · **Status:** proposal, not yet implemented
+**The Unix philosophy for personal data:** small tools that each do one thing, working together through plain files you own.
 
 A small set of specifications that let independent people build the pieces of personal-data software (importers, storage, processors, dashboards, AI assistants) and have those pieces work together. They share files and a few small protocols instead of each building a whole private stack.
+
+**Version:** 0.1-draft · **Status:** proposal, not yet implemented
 
 ## The problem: one vertical stack per app
 
